@@ -31,9 +31,10 @@ As explained in the paper, the activation patching experiments are performed onl
 ├── resources/
 │   └── cross_lingual_framenet/
 │       ├── README.md
-│       ├── german/translation_annotations.numbers
-│       ├── italian/translation_annotations.numbers
-│       └── chinese/translation_annotations.numbers
+│       ├── ga_la_sw/frame_labels_ga_la_sw.csv
+│       ├── german/german_annotations.csv
+│       ├── italian/italian_annotations.csv
+│       └── chinese/chinese_annotations.csv
 ├── scripts/
 │   ├── 01_preprocess_frames.py
 │   ├── 02_run_and_evaluate_resume.py

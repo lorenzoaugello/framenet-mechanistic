@@ -61,7 +61,7 @@ The following are the tested models. The same links are provided in the paper.
 ## Scope and reproducibility notes to keep in mind before running
 
 - The script 02_run_and_evaluate_resume.py in `scripts` implements the four primary languages: English (`en`), German (`de`), Italian (`it`), and Chinese (`zh`). For implementing the experiments for the three additional languages (Modern Irish, Swahili and Latin), please use the following script, always in the `scripts` folder: 02_run_and_evaluate_additional_languages.py. The pipeline is analogous.
-- The script 02_run_and_evaluate_resume.py only lists the four initially tested models. For running withmultilingual LlamaX, just change the model name and path in the script with the following: `llamax3-8b": "LLaMAX/LLaMAX3-8B`. Otherwise, specify
+- The script 02_run_and_evaluate_resume.py only lists the four initially tested models. For running withmultilingual LlamaX, just change the model name and path in the script with the following: `"llamax3-8b": "LLaMAX/LLaMAX3-8B"`. Otherwise, specify
   ```bash
   --models llamax3-8b
   ```

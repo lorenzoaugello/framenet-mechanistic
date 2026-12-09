@@ -16,13 +16,15 @@ Also, we report the frame elements translated in
 - Latin;
 - Swahili.
 
-We reference to the table in the appendix of the paper for detailed lexical fillers translations.
+For detailed lexical fillers translations, the subfolder named `additional_languages` is provided, where all the fillers (three per each frame element, per each language) are reported. There, instructions on how to run the experiments for the additional languages are provided as well.
 
-Once obtained, validated and aligned, all the translations were included in the data preprocessing and running scripts. For development reasons, the scripts do not read the annotatiopns from an external file, but they include the list of translations themselves.
+Once obtained, validated and aligned, all the translations were included in the data preprocessing and running scripts. For development reasons, the scripts for the main experiment do not read the annotatiopns from an external file, but they include the list of translations themselves.
 
-The `scripts` subfolder contains the scripts to reproduce the experiments. They are numbered from 1 to 5 and they are divided: first, we experiment with the four initial languages (English, German, Italian and Chinese) and four initial models (see below for a list of the models used); and second we test the models on additional three low-resourced languages (Latin, Modern Irish and Swahili), and we test an additional multilingual model. To run the experiment for the additional languages, please reference the script `02_run_and_evaluate_additional_languages.py`.
+The `scripts` subfolder contains the scripts to reproduce the experiments for the main languages. They are numbered from 1 to 5 and they are divided: first, we experiment with the four initial languages (English, German, Italian and Chinese) and four initial models (see below for a list of the models used); and second we test the models on additional three low-resourced languages (Latin, Modern Irish and Swahili), and we test an additional multilingual model. To run the experiment for the additional languages, please reference the script `02_run_and_evaluate_additional_languages.py`.
 
 As explained in the paper, the activation patching experiments are performed only with the initial four languages (see the Methodology section for reference).
+
+The `additional_languages` subfolder provides details on how to run experiments for Modern irish, Latin and Swahili.
 
 ## Repository layout
 
@@ -40,8 +42,12 @@ As explained in the paper, the activation patching experiments are performed onl
 │   ├── 02_run_and_evaluate_resume.py
 │   ├── 03_run_confirmatory_pipeline_resume.py
 │   ├── 04_run_fe_subset_patch_experiment.py
-│   ├── 05_analyze_fe_subset_interactions.py
-│   └── 02_run_and_evaluate_additional_languages.py
+│   └── 05_analyze_fe_subset_interactions.py
+├── additional_languages/
+│   ├── README.md
+│   ├── fillers.csv
+│   ├── fillers_long.csv
+│   └── run_additional_language_experiment.py
 
 ├── outputs/                 # generated runs; ignored by Git
 ├── requirements.txt
@@ -61,7 +67,7 @@ The following are the tested models. The same links are provided in the paper.
 
 ## Scope and reproducibility notes to keep in mind before running
 
-- The script 02_run_and_evaluate_resume.py in `scripts` implements the four primary languages: English (`en`), German (`de`), Italian (`it`), and Chinese (`zh`). For implementing the experiments for the three additional languages (Modern Irish, Swahili and Latin), please use the following script, always in the `scripts` folder: 02_run_and_evaluate_additional_languages.py. The pipeline is analogous.
+- The script 02_run_and_evaluate_resume.py in `scripts` implements the four primary languages: English (`en`), German (`de`), Italian (`it`), and Chinese (`zh`). For implementing the experiments for the three additional languages (Modern Irish, Swahili and Latin), please consult the correspondent dedicated subfolder.
 - The script 02_run_and_evaluate_resume.py only lists the four initially tested models. For running withmultilingual LlamaX, just change the model name and path in the script with the following: `"llamax3-8b": "LLaMAX/LLaMAX3-8B"`. Otherwise, specify
   ```bash
   --models llamax3-8b

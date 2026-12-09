@@ -8,7 +8,9 @@ In this directory we list the annotations for the German, Italian, and Chinese t
 | Italian | `italian_annotations.csv`|
 | Chinese | `chinese_annotations.csv` |
 
-Each workbook contains the English filler, its translation, and two annotators' ratings for semantic fidelity and naturalness. The supplied tables cover the eight selected frames, three selected frame elements per frame, and three candidate fillers per frame element. The columns  are `frame`, `frame_element`, `english_filler`, `translation`, `annotator_1_semantic_fidelity`, `annotator_1_naturalness`, `annotator_2_semantic_fidelity`, `annotator_2_naturalness`, and `score_scale`.
+Each csv file contains the English filler (FE component), its translation, and annotations and ratings for semantic fidelity and naturalness from the two annotators included for each language. The supplied tables cover the eight selected frames, three selected frame elements per frame, and three candidate fillers per frame element. The columns  are `frame`, `frame_element`, `english_filler`, `translation`, `annotator_1_semantic_fidelity`, `annotator_1_naturalness`, `annotator_2_semantic_fidelity`, `annotator_2_naturalness`, and `score_scale`.
+
+For a definition and a distinction between frames, frame elements and fillers, we reference the paper (in particular, see the Introduction and the Data section).
 
 Additionally:
 

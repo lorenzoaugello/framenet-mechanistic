@@ -27,7 +27,7 @@ python experiments/additional_languages/run_additional_language_experiment.py \
 
 If you want to run a small pilot first, use `--models` and `--languages` to select a smaller run. Results will be saved under `experiments/additional_languages/outputs/<run-id>/`.
 
-To run the same experiment with the multilingual model we use in the paper, please add its ID in the script: `"llamax3-8b": "LLaMAX/LLaMAX3-8B"`, and specify when running in the cli with --models llamax3-8b.
+To run the same experiment with the multilingual model we use in the paper, please add its ID in the script: `"llamax3-8b": "LLaMAX/LLaMAX3-8B"`, and specify when running in the cli with `--models llamax3-8b`.
 
 ## Evaluation details
 

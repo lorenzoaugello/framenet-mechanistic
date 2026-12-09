@@ -101,6 +101,8 @@ Run commands from the repository root. Start with one model, language, and seed 
 
 ### 1. Pilot preprocessing and run
 
+N.B. This is just to run an initial pilor experiment with one model, one language, and one seed. These are customizable in the command below.
+
 Preprocessing builds the FrameNet-derived tables and prompt examples under `outputs/pilot/data/`:
 
 ```bash

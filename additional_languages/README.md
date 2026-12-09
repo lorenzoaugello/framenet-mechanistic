@@ -27,6 +27,8 @@ python experiments/additional_languages/run_additional_language_experiment.py \
 
 If you want to run a small pilot first, use `--models` and `--languages` to select a smaller run. Results will be saved under `experiments/additional_languages/outputs/<run-id>/`.
 
+To run the same experiment with the multilingual model we use in the paper, please add its ID in the script: `"llamax3-8b": "LLaMAX/LLaMAX3-8B"`, and specify when running in the cli with --models llamax3-8b.
+
 ## Evaluation details
 
 For each frame, the script enumerates all (3^3) combinations of the three fillers for its three frame elements. It evaluates every subset of one, two, or three elements, yielding 648, 648, and 216 prompts per language for (k=1,2,3), respectively. Duplicate fillers are preserved as supplied in the source table; consequently, repeated entries can produce repeated prompts and are counted with their original multiplicity.

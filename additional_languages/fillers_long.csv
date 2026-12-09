@@ -1,0 +1,73 @@
+frame,frame_element,variant,english,swahili,modern_irish,latin
+Commerce_buy,Buyer,1,customer,mteja,custaiméir,emptor
+Commerce_buy,Buyer,2,client,mteja,cliant,cliens
+Commerce_buy,Buyer,3,shopper,mnunuzi,siopadóir,emptor
+Commerce_buy,Goods,1,jacket,jaketi,seaicéad,paenula
+Commerce_buy,Goods,2,laptop,kompyuta mpakato,ríomhaire glúine,computatrum portatile
+Commerce_buy,Goods,3,bicycle,baiskeli,rothar,birota
+Commerce_buy,Money,1,cash register,rejista ya fedha,clár airgid,arca numeratoria
+Commerce_buy,Money,2,receipt,risiti,admháil,apocha
+Commerce_buy,Money,3,price tag,lebo ya bei,lipéad praghais,nota pretii
+Hiring,Employer,1,company,kampuni,comhlacht,societas
+Hiring,Employer,2,firm,kampuni,gnólacht,firma
+Hiring,Employer,3,agency,wakala,gníomhaireacht,procuratio
+Hiring,Employee,1,applicant,mwombaji,iarratasóir,petitor
+Hiring,Employee,2,candidate,mgombea,iarrthóir,candidatus
+Hiring,Employee,3,graduate,mhitimu,céimí,qui studia absolvit
+Hiring,Position,1,vacancy,nafasi wazi,folúntas,locus vacans
+Hiring,Position,2,job offer,ofa ya kazi,tairiscint poist,munus oblatum
+Hiring,Position,3,position,nafasi ya kazi,post,munus
+Travel,Traveler,1,tourist,mtalii,turasóir,peregrinator
+Travel,Traveler,2,passenger,abiria,paisinéir,vector
+Travel,Traveler,3,traveller,msafiri,taistealaí,viator
+Travel,Mode_of_transportation,1,train,treni,traein,hamaxostichus
+Travel,Mode_of_transportation,2,plane,ndege,eitleán,aeroplanum
+Travel,Mode_of_transportation,3,ship,meli,long,navis
+Travel,Goal,1,station,stesheni,stáisiún,statio
+Travel,Goal,2,airport,uwanja wa ndege,aerfort,portus aeronauticus
+Travel,Goal,3,harbour,bandari,cuan,portus
+Delivery,Deliverer,1,courier,mjumbe,cúiréir,cursor
+Delivery,Deliverer,2,driver,dereva,tiománaí,auriga
+Delivery,Deliverer,3,postman,msambazaji wa barua,fear an phoist,tabellarius
+Delivery,Theme,1,parcel,kifurushi,beart,fasciculus
+Delivery,Theme,2,package,pakiti,pacáiste,sarcina
+Delivery,Theme,3,letter,barua,litir,epistula
+Delivery,Goal,1,address,anwani,seoladh,inscriptio
+Delivery,Goal,2,doorstep,mlango wa nyumba,leac an dorais,limen
+Delivery,Goal,3,mailbox,sanduku la posta,bosca poist,arca litteraria
+Chatting,Interlocutor_1,1,speaker,mzungumzaji,cainteoir,loquens
+Chatting,Interlocutor_1,2,talker,mzungumzaji,cainteoir,locutor
+Chatting,Interlocutor_1,3,narrator,msimulizi,scéalaí,narrator
+Chatting,Interlocutor_2,1,listener,msikilizaji,éisteoir,auditor
+Chatting,Interlocutor_2,2,interlocutor,mshiriki wa mazungumzo,comhchainteoir,sermonis particeps
+Chatting,Interlocutor_2,3,audience,hadhira,lucht éisteachta,auditores
+Chatting,Topic,1,topic,mada,ábhar,argumentum
+Chatting,Topic,2,message,ujumbe,teachtaireacht,nuntius
+Chatting,Topic,3,question,swali,ceist,quaestio
+Education_teaching,Teacher,1,teacher,mwalimu,múinteoir,magister
+Education_teaching,Teacher,2,professor,profesa,ollamh,professor
+Education_teaching,Teacher,3,tutor,mkufunzi,teagascóir,praeceptor
+Education_teaching,Student,1,student,mwanafunzi,mac léinn,discipulus
+Education_teaching,Student,2,pupil,mwanafunzi,dalta,puer discipulus
+Education_teaching,Student,3,learner,mwanafunzi,foghlaimeoir,discens
+Education_teaching,Subject,1,grammar,sarufi,gramadach,grammatica
+Education_teaching,Subject,2,mathematics,hisabati,matamaitic,mathematica
+Education_teaching,Subject,3,history,historia,stair,historia
+Ingestion,Ingestor,1,guest,mgeni,aoi,hospes
+Ingestion,Ingestor,2,diner,mlaji,itheoir,conviva
+Ingestion,Ingestor,3,child,mtoto,páiste,puer
+Ingestion,Ingestibles,1,soup,supu,anraith,ius
+Ingestion,Ingestibles,2,pasta,pasta,pasta,pasta
+Ingestion,Ingestibles,3,salad,saladi,sailéad,holus
+Ingestion,Instrument,1,table,meza,bord,mensa
+Ingestion,Instrument,2,plate,sahani,pláta,patina
+Ingestion,Instrument,3,fork,uma,forc,furca
+Damaging,Cause,1,storm,dhoruba,stoirm,tempestas
+Damaging,Cause,2,vandal,mharibu mali,loitiméir,vastator
+Damaging,Cause,3,flood,mafuriko,tuile,inundatio
+Damaging,Patient,1,window,dirisha,fuinneog,fenestra
+Damaging,Patient,2,roof,paa,díon,tectum
+Damaging,Patient,3,fence,uzio,fál,saepes
+Damaging,Result,1,crack,ufa,scoilteadh,rima
+Damaging,Result,2,hole,shimo,poll,foramen
+Damaging,Result,3,wreckage,mabaki ya uharibifu,raic,ruinae

@@ -1,6 +1,6 @@
-# Frame Prediction and Decomposition for Mechanistic Interpretability
+# Frame Prediction and Decomposition for Mechanistic Interpretability of Language Models
 
-This repository includes the code and multilingual annotation resources for the paper *Frame Prediction and Decomposition for Mechanistic Interpretability of Large Language Models*.
+This repository includes the code and multilingual annotation resources for the paper *Frame Prediction and Decomposition for Mechanistic Interpretability of Language Models*.
 
 First, we give an overview of how the repository is structured, divided into a resource subfolder and a scripts subfolder. 
 
